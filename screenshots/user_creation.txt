@@ -1,0 +1,20 @@
+SQL> ALTER SESSION SET CONTAINER = sh_pdb_31363_2025;
+Session altered.
+
+SQL> GRANT CONNECT, RESOURCE TO Shmo_plsqlauca_31363_2025;
+Grant succeeded.
+SQL> GRANT DBA TO Shmo_plsqlauca_31363_2025;
+Grant succeeded.
+
+SQL> SELECT username, account_status, created FROM dba_users WHERE username = 'SHMO_PLSQLAUCA_31363_2025';
+USERNAME                       ACCOUNT_STATUS    CREATED
+------------------------------ ----------------- -------
+SHMO_PLSQLAUCA_31363_2025      OPEN              29-JUN-26
+
+SQL> SELECT grantee, granted_role, admin_option, default_role FROM dba_role_privs WHERE grantee = 'SHMO_PLSQLAUCA_31363_2025';
+GRANTEE                        GRANTED_ROLE      ADM DEFAULT_ROLE
+------------------------------ ----------------- --- ------------
+SHMO_PLSQLAUCA_31363_2025      PDB_DBA           YES YES
+SHMO_PLSQLAUCA_31363_2025      RESOURCE          NO  YES
+SHMO_PLSQLAUCA_31363_2025      DBA               NO  YES
+SHMO_PLSQLAUCA_31363_2025      CONNECT           NO  YES

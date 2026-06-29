@@ -1,0 +1,10 @@
+OEM Express Dashboard URL: https://localhost:5500/em
+Login credentials: SYS / (your SYS password) AS SYSDBA
+
+Steps to view PDB list:
+1. Open browser and navigate to https://localhost:5500/em
+2. Log in as SYS with SYSDBA role
+3. Navigate to: Configuration > Containers or PDBs section
+4. You should see: SH_PDB_31363_2025 in the list
+
+If SSL certificate warning appears, click Advanced/Proceed to continue.

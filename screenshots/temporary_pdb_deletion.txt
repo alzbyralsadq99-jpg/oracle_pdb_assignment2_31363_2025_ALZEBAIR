@@ -1,0 +1,13 @@
+
+Pluggable database altered.
+
+
+Pluggable database dropped.
+
+
+NAME					 OPEN_MODE
+---------------------------------------- ---------------
+ORCLPDB 				 READ WRITE
+PDB$SEED				 READ ONLY
+SH_PDB_31363_2025			 READ WRITE
+

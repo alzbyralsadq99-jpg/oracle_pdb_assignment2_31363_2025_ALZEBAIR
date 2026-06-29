@@ -1,0 +1,14 @@
+
+Pluggable database created.
+
+
+Warning: PDB altered with errors.
+
+
+NAME					 OPEN_MODE
+---------------------------------------- ---------------
+ORCLPDB 				 READ WRITE
+PDB$SEED				 READ ONLY
+SH_PDB_31363_2025			 READ WRITE
+SH_TO_DELETE_PDB_31363_2025		 READ WRITE
+

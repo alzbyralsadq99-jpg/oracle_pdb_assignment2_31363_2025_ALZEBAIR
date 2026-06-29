@@ -1,0 +1,17 @@
+SQL> CONNECT Shmo_plsqlauca_31363_2025/Pass_2025#Oracle@SH_PDB_31363_2025
+Connected.
+
+SQL> SELECT USER FROM DUAL;
+USER
+------------------------------
+SHMO_PLSQLAUCA_31363_2025
+
+SQL> SELECT SYS_CONTEXT('USERENV', 'CON_NAME') AS con_name FROM DUAL;
+CON_NAME
+------------------------------
+SH_PDB_31363_2025
+
+SQL> SELECT SYS_CONTEXT('USERENV', 'DB_NAME') AS db_name FROM DUAL;
+DB_NAME
+------------------------------
+SH_PDB_31363_2025

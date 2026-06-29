@@ -1,0 +1,7 @@
+SQL> ALTER PLUGGABLE DATABASE sh_pdb_31363_2025 OPEN;
+Warning: PDB altered with errors.
+
+SQL> SELECT name, open_mode FROM v WHERE name = 'SH_PDB_31363_2025';
+NAME                           OPEN_MODE
+----------------------------- ----------
+SH_PDB_31363_2025              READ WRITE
